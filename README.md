@@ -14,7 +14,6 @@ The target variable is `hospital_death`, which indicates whether a patient survi
 - Scikit-learn
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
 
 ## Machine Learning Algorithm
 - Random Forest Classifier
